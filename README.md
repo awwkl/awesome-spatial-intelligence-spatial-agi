@@ -9,17 +9,14 @@
 </div>
 
 <p align="center">
-  <img src="assets/cover.jpg" width="72%" alt="Spatial Intelligence — The handbook as one world">
+  <img src="assets/cover.jpg" width="72%" alt="Map of the five parts of the Spatial Intelligence handbook">
 </p>
-<p align="center"><sub>The handbook as one world. The five stepping stones trace the history of spatial intelligence. Representations sit at the center, surrounded by perception, reasoning and generation. Applications line the coast, with open questions on the horizon.</sub></p>
 
 # 🎇 Introduction
 
-You put a mug on the kitchen table, walk into the hall and turn around. Where is the mug now? What would you see from the other side of the table? Could you reach it without moving the chair?
+A reading list for the [Spatial Intelligence handbook](https://spatial-agi.github.io/), organized by chapter and topic.
 
-We study spatial intelligence through the representations a system can **construct, maintain and manipulate** as it observes and acts in the world. This list follows the five parts and 17 chapters of the [handbook](https://spatial-agi.github.io/).
-
-The README highlights **1,555 works**. The [chapter index](bib/README.md) includes all **3,017 references** cited in the book, with a [BibTeX file](bib/refs.bib) for the full list. A work can appear in several chapters and counts once here.
+**1,555 selected works** · [All 3,017 references by chapter](bib/README.md) · [BibTeX](bib/refs.bib)
 
 ---
 
@@ -45,10 +42,6 @@ The README highlights **1,555 works**. The [chapter index](bib/README.md) includ
   - [2. A Definition in Motion: Revisiting Spatial Intelligence](#sec-2)
     - [2.1. The Landscape of Spatial Intelligence](#sec-2-1)
     - [2.2. Defining A Spatial Intelligence Framework](#sec-2-2)
-  - [3. Scope and Structure of This Handbook](#sec-3)
-    - [3.1. The Research Pillars of Spatial Intelligence](#sec-3-1)
-    - [3.2. Goal of the Handbook: Charting a Research Ecosystem](#sec-3-2)
-    - [3.3. How to Read This Handbook](#sec-3-3)
 - [🧱 Part II · Spatially Aware Representation: Building Blocks of Space](#sec-P2)
   - [4. Single-Modal Spatial Representation](#sec-4)
     - [4.1. 2D](#sec-4-1)
@@ -91,7 +84,6 @@ The README highlights **1,555 works**. The [chapter index](bib/README.md) includ
     - [6.5. Multimodal Spatial Perception](#sec-6-5)
       - [6.5.1. Audio-Visual Spatial Localization](#sec-6-5-1)
       - [6.5.2. Vision-Language Grounding](#sec-6-5-2)
-    - [6.6. Summary and Outlook](#sec-6-6)
   - [7. Spatial Reasoning](#sec-7)
     - [7.1. Rule-based Symbolic Spatial Reasoning](#sec-7-1)
       - [7.1.1. Geometric and Algebraic Reasoning](#sec-7-1-1)
@@ -118,9 +110,6 @@ The README highlights **1,555 works**. The [chapter index](bib/README.md) includ
       - [7.3.8. World-Model-based Spatial Reasoning](#sec-7-3-8)
     - [7.4. Hybrid Spatial Reasoning](#sec-7-4)
     - [7.5. Spatial Reasoning Benchmarks](#sec-7-5)
-      - [7.5.1. Comparative Analysis](#sec-7-5-1)
-      - [7.5.2. Future Directions](#sec-7-5-2)
-    - [7.6. Summary and Outlook](#sec-7-6)
   - [8. Spatial Reconstruction and Generation](#sec-8)
     - [8.1. 2D Spatial Generation](#sec-8-1)
       - [8.1.1. Text-to-image Generation](#sec-8-1-1)
@@ -154,7 +143,6 @@ The README highlights **1,555 works**. The [chapter index](bib/README.md) includ
       - [8.6.2. Generative World Model](#sec-8-6-2)
       - [8.6.3. Mental World Modeling](#sec-8-6-3)
     - [8.7. Programmatic and Symbolic Spatial Generation](#sec-8-7)
-    - [8.8. Summary and Outlook](#sec-8-8)
 - [🤖 Part IV · Applications](#sec-P4)
   - [9. Spatial Intelligence for Embodied Systems](#sec-9)
     - [9.1. Robotic Manipulation](#sec-9-1)
@@ -173,12 +161,10 @@ The README highlights **1,555 works**. The [chapter index](bib/README.md) includ
     - [12.1. Medicine and Clinical Healthcare](#sec-12-1)
     - [12.2. Natural Science](#sec-12-2)
   - [13. Spatial Intelligence for Intelligent Assistance](#sec-13)
-    - [13.1. Introduction](#sec-13-1)
     - [13.2. System Overview](#sec-13-2)
     - [13.3. Pivotal Task-1: Managing the Physical Environment](#sec-13-3)
     - [13.4. Pivotal Task-2: Co-habiting and Collaborating](#sec-13-4)
     - [13.5. Pivotal Task-3: Empowering Vulnerable Users](#sec-13-5)
-    - [13.6. Established Tools and Systems](#sec-13-6)
     - [13.7. Challenges](#sec-13-7)
   - [14. Spatial Intelligence for Others](#sec-14)
     - [14.1. Architecture, Engineering, and Construction](#sec-14-1)
@@ -186,7 +172,6 @@ The README highlights **1,555 works**. The [chapter index](bib/README.md) includ
     - [14.3. Cultural Heritage and Archaeology](#sec-14-3)
     - [14.4. Marine and Underwater Systems](#sec-14-4)
     - [14.5. Retail and Smart Spaces](#sec-14-5)
-    - [14.6. Outlook](#sec-14-6)
 - [🔮 Part V · Discussions and Futures](#sec-P5)
   - [15. Foundations: What Spatial Intelligence Requires](#sec-15)
     - [15.1. Spatial Observability and Identifiability](#sec-15-1)
@@ -199,7 +184,6 @@ The README highlights **1,555 works**. The [chapter index](bib/README.md) includ
     - [16.2. Benchmarking Gaps](#sec-16-2)
     - [16.3. Deployment Bottlenecks](#sec-16-3)
     - [16.4. Future Directions](#sec-16-4)
-  - [17. Conclusion](#sec-17)
 - [🚀 Useful Links](#sec-links)
 - [❤️ Citation](#sec-citation)
 
@@ -209,12 +193,10 @@ The README highlights **1,555 works**. The [chapter index](bib/README.md) includ
 
 # 🏛 Part I · Introduction and Background
 
-How did a map, a set of coordinates and a learned model of a scene come to describe the same problem?
-
 <p align="center">
-  <img src="assets/part1.jpg" width="90%" alt="Figure I — Part I in one view: (1) why now, as scattered data condense into a grounded world, (2) how it evolved, one room in each of five er">
+  <img src="assets/part1.jpg" width="90%" alt="Five eras of spatial representation, from symbolic maps to world models.">
 </p>
-<p align="center"><sub><b>Figure I.</b> Part I in one view: (1) why now, as scattered data condense into a grounded world, (2) how it evolved, one room in each of five eras, (3) what it is, a loop of perceiving, reasoning, predicting, and acting.</sub></p>
+<p align="center"><sub><b>Figure I.</b> Five eras of spatial representation, from symbolic maps to world models.</sub></p>
 
 <a name="sec-1"></a>
 
@@ -225,8 +207,6 @@ How did a map, a set of coordinates and a learned model of a scene come to descr
 <a name="sec-1-1"></a>
 
 ### 1.1. Why Spatial Intelligence? Why Now?
-
-An agent that walks around a table sees its far side for the first time. It has to reconcile that view with the objects it saw a moment ago, including those now out of sight.
 
 <p align="center">
   <img src="assets/shifts.jpg" width="88%" alt="Figure 1.1 — Four shifts behind spatial intelligence">
@@ -255,8 +235,6 @@ An agent that walks around a table sees its far side for the first time. It has 
 
 ### 1.2. Historical Evolution and Milestones
 
-The dates mark shifts in the dominant representation. Several of the methods in the first two eras remain part of current systems.
-
 <p align="center">
   <img src="assets/five-eras.jpg" width="90%" alt="Figure 1.2 — The historical evolution of spatial intelligence across five representation-centric eras, from explicit symbolic structure, throug">
 </p>
@@ -273,7 +251,7 @@ The dates mark shifts in the dominant representation. Several of the methods in 
 | **Main fields** | cognitive science, classical AI, early robotics | robotics, photogrammetry and vision, GIS | computer vision, autonomous driving | multimodal AI, neural rendering, embodied AI | embodied AI, simulation and digital twins, AR/VR |
 | **Left unsolved** | meaning asserted by rules, not inferred from noisy sensing | features and pipelines engineered by hand | one model per task; no persistent world model | no persistent state that action updates | open: long-horizon consistency under motion and partial observability |
 
-The timeline follows Figure 1.3. The date of a milestone can precede the edition or report cited here.
+Milestone dates follow Figure 1.3 and may precede the cited publication.
 
 **2026**
 
@@ -487,8 +465,6 @@ The timeline follows Figure 1.3. The date of a milestone can precede the edition
 
 ### 2.2. Defining A Spatial Intelligence Framework
 
-What does the system keep about a place? Which observations change that state, and which predictions or actions does it support?
-
 <p align="center">
   <img src="assets/framework.jpg" width="86%" alt="Figure 2.1 — Spatial intelligence as a closed loop between an AI system &lt;i&gt;𝒮&lt;/i&gt; and its environment &lt;i&gt;ℰ&lt;/i&gt;">
 </p>
@@ -502,47 +478,16 @@ What does the system keep about a place? Which observations change that state, a
 
 - [**Embodied AI: From LLMs to World Models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2509.20021) <!-- 09-25 -->
 
-<a name="sec-3"></a>
-
-## 3. Scope and Structure of This Handbook
-
-[Read Chapter 3](https://spatial-agi.github.io/read/chapter-3/)
-
-<a name="sec-3-1"></a>
-
-### 3.1. The Research Pillars of Spatial Intelligence
-
-Chapters 4–5 cover spatial representations. Chapters 6–8 follow those representations through perception, reasoning and generation. Chapters 9–14 examine how the same choices play out in deployed systems.
-
-<a name="sec-3-2"></a>
-
-### 3.2. Goal of the Handbook: Charting a Research Ecosystem
-
-To compare two systems, trace a piece of spatial information from the observation that introduced it to the decision that used it. A camera pose, a relation between objects and a remembered route each make different errors visible.
-
-<a name="sec-3-3"></a>
-
-### 3.3. How to Read This Handbook
-
-| Reader | Suggested route |
-|:--|:--|
-| Students | Start with [Part I](#sec-P1), then [representations](#sec-P2) and one [application](#sec-P4). |
-| Researchers | Read [Chapters 6–8](#sec-P3) alongside [applications](#sec-P4) and [open questions](#sec-P5). |
-| Engineers | Start with [reconstruction and generation](#sec-8), follow a [deployed system](#sec-P4), then check [deployment bottlenecks](#sec-16-3). |
-| Readers from other disciplines | Begin with [definitions](#sec-2), find your [domain](#sec-P4), then look up the [representation](#sec-P2) it uses. |
-
 ---
 
 <a name="sec-P2"></a>
 
 # 🧱 Part II · Spatially Aware Representation: Building Blocks of Space
 
-A depth map records distance along a ray. A mesh records surfaces. A sentence can describe a relation between objects outside the current field of view. Chapters 4 and 5 examine how to move between these descriptions.
-
 <p align="center">
-  <img src="assets/part2.jpg" width="90%" alt="Figure II — Part II in one view">
+  <img src="assets/part2.jpg" width="90%" alt="Representations of the same object in images, depth maps, point clouds, meshes, voxels, Gaussians, language and audio.">
 </p>
-<p align="center"><sub><b>Figure II.</b> Part II in one view. (1) Encode first: a scene must be encoded before it can be perceived, reasoned about, or acted on. (2) One modality at a time: the same object as pixels, depth, points, meshes, voxels, and Gaussians, and then as language and sound, from explicit geometry to implicit structure (Chapter 4). (3) Into a shared space: the separate encodings are aligned in one space without losing the geometry that makes them spatially meaningful (Chapter 5).</sub></p>
+<p align="center"><sub><b>Figure II.</b> Representations of the same object in images, depth maps, point clouds, meshes, voxels, Gaussians, language and audio.</sub></p>
 
 <a name="sec-4"></a>
 
@@ -925,20 +870,16 @@ A depth map records distance along a ray. A mesh records surfaces. A sentence ca
 
 # 🧠 Part III · Spatial Intelligence: From Perception to Generation
 
-The next three chapters follow a spatial representation from observations to decisions and predicted scenes.
-
 <p align="center">
-  <img src="assets/part3.jpg" width="90%" alt="Figure III — Part III in one view">
+  <img src="assets/part3.jpg" width="90%" alt="Perception, reasoning and generation in a task that requires moving a cup around an obstacle.">
 </p>
-<p align="center"><sub><b>Figure III.</b> Part III in one view. (1) Perceive: a given scene is separated into objects, depth, relational structure, and motion. (2) Reason: the understood scene supports inference and planning, here a path that carries the cup around an obstacle to the shelf. (3) Generate: an intent unfolds into images, 3D scenes, video, motion, and whole worlds, so that generation runs the loop in reverse.</sub></p>
+<p align="center"><sub><b>Figure III.</b> Perception, reasoning and generation in a task that requires moving a cup around an obstacle.</sub></p>
 
 <a name="sec-6"></a>
 
 ## 6. Spatial Perception
 
 [Read Chapter 6](https://spatial-agi.github.io/read/chapter-6/) · [Chapter references](bib/chapters/06.md)
-
-Spatial perception locates objects, recovers the structure around them and tracks how both change with time.
 
 <a name="sec-6-1"></a>
 
@@ -1724,19 +1665,11 @@ Spatial perception locates objects, recovers the structure around them and track
 - [**GRES: Generalized Referring Expression Segmentation** ![Paper][venue-cvpr]](https://arxiv.org/abs/2306.00968) [![Star](https://img.shields.io/github/stars/henghuiding/ReLA.svg?style=social&label=Star)](https://github.com/henghuiding/ReLA) <!-- 06-23 -->
 - [**Grounding DINO: Marrying DINO with Grounded Pre-training for Open-Set Object Detection** ![Paper][venue-eccv]](https://arxiv.org/abs/2303.05499) [![Star](https://img.shields.io/github/stars/IDEA-Research/GroundingDINO.svg?style=social&label=Star)](https://github.com/IDEA-Research/GroundingDINO) <!-- 03-23 -->
 
-<a name="sec-6-6"></a>
-
-### 6.6. Summary and Outlook
-
-A prior can fill a hole in a depth map or complete an occluded object. A downstream planner also needs to know which surfaces the sensor actually observed.
-
 <a name="sec-7"></a>
 
 ## 7. Spatial Reasoning
 
 [Read Chapter 7](https://spatial-agi.github.io/read/chapter-7/) · [Chapter references](bib/chapters/07.md)
-
-Spatial reasoning ranges from proving that two regions intersect to choosing a route through an unfamiliar building.
 
 <a name="sec-7-1"></a>
 
@@ -2449,11 +2382,7 @@ Spatial reasoning ranges from proving that two regions intersect to choosing a r
 
 ### 7.5. Spatial Reasoning Benchmarks
 
-<a name="sec-7-5-1"></a>
-
-#### 7.5.1. Comparative Analysis
-
-Table 7.6 lists 61 entries in four groups. Counts follow the handbook and may refer to questions, scenes, videos or environments. “Undeclared” marks a perspective the table leaves unspecified. For Q-Spatial++, the first link is the original dataset paper. SVQA-R1 is the evaluation cited in the handbook.
+Counts follow Table 7.6 and may refer to questions, scenes, videos or environments. “Undeclared” indicates an unspecified perspective. Q-Spatial++ links to the dataset paper and SVQA-R1 to the evaluation cited in the handbook.
 
 **Physical Focused Spatial Reasoning**
 
@@ -2536,25 +2465,11 @@ Table 7.6 lists 61 entries in four groups. Counts follow the handbook and may re
 | [R2R](https://arxiv.org/abs/1711.07280) · [Code](https://github.com/peteanderson80/Matterport3DSimulator) | 2018 | 21,567 | Image/Path | Multi | Ego | Real | Navigation |
 | [RxR](https://arxiv.org/abs/2010.07954) | 2020 | 126,069 | Image/Path | Multi | Ego | Real | Navigation |
 
-<a name="sec-7-5-2"></a>
-
-#### 7.5.2. Future Directions
-
-Can one evaluation test perceptual accuracy, symbolic precision, memory and long-horizon action together? A useful test would let the agent gather more evidence and then ask whether it revised its earlier answer.
-
-<a name="sec-7-6"></a>
-
-### 7.6. Summary and Outlook
-
-A geometric solver can give a precise answer for the wrong scene. The open question is how to carry uncertainty from perception into a constraint, a plan or a generated program.
-
 <a name="sec-8"></a>
 
 ## 8. Spatial Reconstruction and Generation
 
 [Read Chapter 8](https://spatial-agi.github.io/read/chapter-8/) · [Chapter references](bib/chapters/08.md)
-
-The same scene may have to satisfy a camera trajectory, a text description, a motion constraint and the observations already available.
 
 <a name="sec-8-1"></a>
 
@@ -3458,24 +3373,16 @@ The same scene may have to satisfy a camera trajectory, a text description, a mo
 
 - [**ShapeAssembly: learning to generate programs for 3D shape structure synthesis** ![Paper][venue-tog]](https://arxiv.org/abs/2009.08026) [![Star](https://img.shields.io/github/stars/rkjones4/ShapeAssembly.svg?style=social&label=Star)](https://github.com/rkjones4/ShapeAssembly) <!-- 09-20 -->
 
-<a name="sec-8-8"></a>
-
-### 8.8. Summary and Outlook
-
-Across images, 3D scenes, video, motion, 4D generation, world models and programs, a recurring test is to revisit a place after an edit. Which changes should persist, and from which viewpoints?
-
 ---
 
 <a name="sec-P4"></a>
 
 # 🤖 Part IV · Applications
 
-A home robot, a surgical navigation system and an underwater survey vehicle face different costs when a map is incomplete or out of date.
-
 <p align="center">
-  <img src="assets/part4.jpg" width="90%" alt="Figure IV — Part IV at a glance">
+  <img src="assets/part4.jpg" width="90%" alt="Applications in robotics, extended reality, geospatial systems, biomedicine and assistive technology.">
 </p>
-<p align="center"><sub><b>Figure IV.</b> Part IV at a glance. (1) Leave the lab: deployment tests spatial intelligence under latency, safety, sensor failure, and the cost of error. (2) Domain by domain: embodied agents, extended reality, geo-spatial and scientific settings, assistants, and further fields, each stressing a different axis. (3) A horizontal foundation: one shared layer beneath science, industry, and daily life, with gaps found in the field feeding back into it.</sub></p>
+<p align="center"><sub><b>Figure IV.</b> Applications in robotics, extended reality, geospatial systems, biomedicine and assistive technology.</sub></p>
 
 <a name="sec-9"></a>
 
@@ -4022,12 +3929,6 @@ A home robot, a surgical navigation system and an underwater survey vehicle face
 
 [Read Chapter 13](https://spatial-agi.github.io/read/chapter-13/) · [Chapter references](bib/chapters/13.md)
 
-<a name="sec-13-1"></a>
-
-### 13.1. Introduction
-
-“Where did I leave my glasses?” and “Put my glasses away” draw on the same memory of a home. The second request also requires a safe action and a way to check its result.
-
 <a name="sec-13-2"></a>
 
 ### 13.2. System Overview
@@ -4169,17 +4070,9 @@ A home robot, a surgical navigation system and an underwater survey vehicle face
 - [**Smart wheelchairs: A literature review** ![Paper][venue-paper]](https://doi.org/10.1682/jrrd.2004.08.0101) <!-- 05 -->
 - [**An experimental system for auditory image representations** ![Paper][venue-paper]](https://doi.org/10.1109/10.121642) <!-- 92 -->
 
-<a name="sec-13-6"></a>
-
-### 13.6. Established Tools and Systems
-
-Personal agents remember preferences and carry out digital tasks. Camera-based assistants can answer questions about the current view. Home robots can move through the space and change it. A shared challenge is keeping the user’s instructions, the last observation and the current state of the home in agreement.
-
 <a name="sec-13-7"></a>
 
 ### 13.7. Challenges
-
-A person may move an object, change a routine or withdraw permission to record a room. How should an assistant revise its memory, explain its actions and recover from mistakes?
 
 **2026**
 
@@ -4323,24 +4216,16 @@ A person may move an object, change a routine or withdraw permission to record a
 - [**Product Recognition in Store Shelves as a Sub-Graph Isomorphism Problem** ![Paper][venue-paper]](https://doi.org/10.1007/978-3-319-68560-1_61) <!-- 17 -->
 - [**Scalable Person Re-identification: A Benchmark** ![Paper][venue-iccv]](https://doi.org/10.1109/iccv.2015.133) <!-- 15 -->
 
-<a name="sec-14-6"></a>
-
-### 14.6. Outlook
-
-The reference frame changes from a building plan to a playing field, an artifact, a seabed or a shelf. In each case, the system has to register observations taken at different times and decide which differences reflect real changes.
-
 ---
 
 <a name="sec-P5"></a>
 
 # 🔮 Part V · Discussions and Futures
 
-What evidence justifies an update to a world model, and how can we tell whether that update helped?
-
 <p align="center">
-  <img src="assets/part5.jpg" width="90%" alt="Figure V — Part V in one view">
+  <img src="assets/part5.jpg" width="90%" alt="A household robot tracks changes in a kitchen while objects move out of view.">
 </p>
-<p align="center"><sub><b>Figure V.</b> Part V in one view. (1) What it requires: a household robot must keep one consistent account of its kitchen while it turns away, people move things, and a stack of cans may topple. (2) Where the gaps are: the loop from perception to action still breaks, benchmark success diverges from deployment, and consistency erodes over long horizons. (3) What comes next: open problems that set the directions for future work.</sub></p>
+<p align="center"><sub><b>Figure V.</b> A household robot tracks changes in a kitchen while objects move out of view.</sub></p>
 
 <a name="sec-15"></a>
 
@@ -4348,13 +4233,9 @@ What evidence justifies an update to a world model, and how can we tell whether 
 
 [Read Chapter 15](https://spatial-agi.github.io/read/chapter-15/) · [Chapter references](bib/chapters/15.md)
 
-The questions below concern what a system can observe, what it must retain and how to test the predictions it makes.
-
 <a name="sec-15-1"></a>
 
 ### 15.1. Spatial Observability and Identifiability
-
-> What can be inferred from limited observations, and what remains underdetermined?
 
 **2026**
 
@@ -4364,8 +4245,6 @@ The questions below concern what a system can observe, what it must retain and h
 <a name="sec-15-2"></a>
 
 ### 15.2. Representation and State Sufficiency
-
-> Which information must a representation retain, and for which operations?
 
 **2026**
 
@@ -4384,8 +4263,6 @@ The questions below concern what a system can observe, what it must retain and h
 
 ### 15.3. Persistent World States and Belief Updating
 
-> How can a world state be maintained and revised over time?
-
 **2026**
 
 - [**WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.39721) <!-- 10-26 -->
@@ -4402,8 +4279,6 @@ The questions below concern what a system can observe, what it must retain and h
 
 ### 15.4. Predictive Validity and Physical Grounding
 
-> When can its predictions be trusted?
-
 **2026**
 
 - [**Vision-Language-Action or World-Action? Just Action Models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.37219) <!-- 10-26 -->
@@ -4417,8 +4292,6 @@ The questions below concern what a system can observe, what it must retain and h
 <a name="sec-15-5"></a>
 
 ### 15.5. Situated and Interactive Spatial Intelligence
-
-> How is spatial knowledge acquired and used through interaction, in environments shared with other agents?
 
 **2026**
 
@@ -4437,76 +4310,42 @@ The questions below concern what a system can observe, what it must retain and h
 
 [Read Chapter 16](https://spatial-agi.github.io/read/chapter-16/) · [Chapter references](bib/chapters/16.md)
 
-These gaps appear when systems have to revisit a place, revise a decision or share a map.
-
 <a name="sec-16-1"></a>
 
 ### 16.1. Research Gaps along the Loop
 
-- **Models recognize scenes without relating views to one another.**
-  - [**Same Space or Not: Benchmarking Spatial Intelligence Through Cross-View Contradictions** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.23959) <!-- 10-26 -->
-  - [**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs** ![Paper][venue-arxiv]](https://arxiv.org/abs/2609.39588) <!-- 09-26 -->
-- **Memory breaks when it has to be revised.**
-  - [**Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?** ![Paper][venue-iclr]](https://arxiv.org/abs/2602.07055) <!-- 02-26 -->
-- **Pixel prediction is mismatched with the needs of control.**
-  - [**Understanding the limits of latent world models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.37588) <!-- 10-26 -->
-  - [**Vision-Language-Action or World-Action? Just Action Models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.37219) <!-- 10-26 -->
-- **Correct perception does not carry through to completed actions.**
-  - [**VABench: Measuring Embodied Spatial Intelligence through Visual Demonstrations, Active Perception, and Metric Control** ![Paper][venue-arxiv]](https://arxiv.org/abs/2609.19554) [![Star](https://img.shields.io/github/stars/zhangzhongbo2213/VABench.svg?style=social&label=Star)](https://github.com/zhangzhongbo2213/VABench) <!-- 09-26 -->
-- **Room-scale results say little about larger spaces.**
-  - [**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs** ![Paper][venue-arxiv]](https://arxiv.org/abs/2609.39588) <!-- 09-26 -->
+- [**Same Space or Not: Benchmarking Spatial Intelligence Through Cross-View Contradictions** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.23959) <!-- 10-26 -->
+- [**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs** ![Paper][venue-arxiv]](https://arxiv.org/abs/2609.39588) <!-- 09-26 -->
+- [**Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?** ![Paper][venue-iclr]](https://arxiv.org/abs/2602.07055) <!-- 02-26 -->
+- [**Understanding the limits of latent world models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.37588) <!-- 10-26 -->
+- [**Vision-Language-Action or World-Action? Just Action Models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.37219) <!-- 10-26 -->
+- [**VABench: Measuring Embodied Spatial Intelligence through Visual Demonstrations, Active Perception, and Metric Control** ![Paper][venue-arxiv]](https://arxiv.org/abs/2609.19554) [![Star](https://img.shields.io/github/stars/zhangzhongbo2213/VABench.svg?style=social&label=Star)](https://github.com/zhangzhongbo2213/VABench) <!-- 09-26 -->
 
 <a name="sec-16-2"></a>
 
 ### 16.2. Benchmarking Gaps
 
-- **Score the belief behind the answer.**
-  - [**Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?** ![Paper][venue-iclr]](https://arxiv.org/abs/2602.07055) <!-- 02-26 -->
-- **Gathering evidence is a separate ability.**
-- **Spatial failures unfold over time.**
-  - [**OVO-S-Bench: A Hierarchical Benchmark for Streaming Spatial Intelligence in Multimodal LLMs** ![Paper][venue-emnlp]](https://arxiv.org/abs/2606.03890) [![Star](https://img.shields.io/github/stars/InternLM/OVO-S-Bench.svg?style=social&label=Star)](https://github.com/InternLM/OVO-S-Bench) <!-- 06-26 -->
-  - [**WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.39721) <!-- 10-26 -->
-- **The same question should be asked at several scales.**
-- **Generated worlds should be judged by what an agent can do in them.**
-- **Benchmarks should borrow construct validity from psychometrics.**
+- [**Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?** ![Paper][venue-iclr]](https://arxiv.org/abs/2602.07055) <!-- 02-26 -->
+- [**OVO-S-Bench: A Hierarchical Benchmark for Streaming Spatial Intelligence in Multimodal LLMs** ![Paper][venue-emnlp]](https://arxiv.org/abs/2606.03890) [![Star](https://img.shields.io/github/stars/InternLM/OVO-S-Bench.svg?style=social&label=Star)](https://github.com/InternLM/OVO-S-Bench) <!-- 06-26 -->
+- [**WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.39721) <!-- 10-26 -->
 
 <a name="sec-16-3"></a>
 
 ### 16.3. Deployment Bottlenecks
 
-- **Guarantees end at the edge of the model.**
-- **The large model cannot sit in the inner loop.**
-  - [**GeoThinker-F: Endogenous Predictive World Representations for Fast Spatial Intelligence** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.20592) <!-- 10-26 -->
-- **A map starts going stale as soon as it is made.**
-- **Real data are scarcest where simulation is least trustworthy.**
-- **A persistent map is also an attack surface.**
-  - [**PASA-KV: Attacking Action-Facing Visual Routes in World Action Models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.39816) <!-- 10-26 -->
+- [**GeoThinker-F: Endogenous Predictive World Representations for Fast Spatial Intelligence** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.20592) <!-- 10-26 -->
+- [**PASA-KV: Attacking Action-Facing Visual Routes in World Action Models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.39816) <!-- 10-26 -->
 
 <a name="sec-16-4"></a>
 
 ### 16.4. Future Directions
 
-- **Persistence and rendering can be separated.**
-  - [**GROME: GROunding Factorized MEmory into Video World Models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.39812) <!-- 10-26 -->
-- **The medium of spatial reasoning can be learned per query.**
-- **The update policy can be trained from experience.**
-  - [**Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?** ![Paper][venue-iclr]](https://arxiv.org/abs/2602.07055) <!-- 02-26 -->
-- **Verification is feasible where part of the state is explicit.**
-  - [**Algebraic World Model: From Exploration to Proofs** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.40503) <!-- 10-26 -->
-  - [**Calibrated for Which Policy? Conformal Uncertainty for Fixed World Models Under Intervention** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.35877) [![Star](https://img.shields.io/github/stars/noumenal-ai/conformal-realrobot-lab.svg?style=social&label=Star)](https://github.com/noumenal-ai/conformal-realrobot-lab) <!-- 08-26 -->
-  - [**Understanding the limits of latent world models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.37588) <!-- 10-26 -->
-- **A shared world state needs the machinery of version control.**
-  - [**CoCoSI: Collaborative Cognitive Map Construction for Spatial Intelligence** ![Paper][venue-arxiv]](https://arxiv.org/abs/2606.10401) <!-- 06-26 -->
-- **A theory of spatial representation has a concrete agenda.**
-  - [**Understanding the limits of latent world models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.37588) <!-- 10-26 -->
-
-<a name="sec-17"></a>
-
-## 17. Conclusion
-
-[Read Chapter 17](https://spatial-agi.github.io/read/chapter-17/)
-
-A simple test runs through the handbook. After an agent moves, can it still predict what it would see and what it could reach? The closing chapter extends that question to several agents sharing a world. They need a record of what changed, a way to inspect the evidence for a belief and a model of the people who may see the scene differently.
+- [**GROME: GROunding Factorized MEmory into Video World Models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.39812) <!-- 10-26 -->
+- [**Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?** ![Paper][venue-iclr]](https://arxiv.org/abs/2602.07055) <!-- 02-26 -->
+- [**Algebraic World Model: From Exploration to Proofs** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.40503) <!-- 10-26 -->
+- [**Calibrated for Which Policy? Conformal Uncertainty for Fixed World Models Under Intervention** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.35877) [![Star](https://img.shields.io/github/stars/noumenal-ai/conformal-realrobot-lab.svg?style=social&label=Star)](https://github.com/noumenal-ai/conformal-realrobot-lab) <!-- 08-26 -->
+- [**Understanding the limits of latent world models** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.37588) <!-- 10-26 -->
+- [**CoCoSI: Collaborative Cognitive Map Construction for Spatial Intelligence** ![Paper][venue-arxiv]](https://arxiv.org/abs/2606.10401) <!-- 06-26 -->
 
 <a name="sec-links"></a>
 
