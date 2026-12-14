@@ -234,11 +234,11 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 ### 1.2. Historical Evolution and Milestones
 
 <p align="center">
-  <img src="assets/five-eras.jpg" width="90%" alt="Figure 1.2 — The historical evolution of spatial intelligence across five representation-centric eras, from explicit symbolic structure, throug">
+  <img src="assets/five-eras.jpg" width="90%" alt="Five eras of spatial intelligence from symbolic representations to executable world models">
 </p>
-<p align="center"><sub><b>Figure 1.2.</b> The historical evolution of spatial intelligence across five representation-centric eras, from explicit symbolic structure, through estimated geometry and learned features, to executable world states. The visual examples highlight the dominant representation and its role in each era. Dates indicate approximate shifts in emphasis, not exclusive boundaries, earlier paradigms remain in use.</sub></p>
+<p align="center"><sub><b>Figure 1.2.</b> Five eras of spatial intelligence, from symbolic representations to executable world models.</sub></p>
 
-<p align="center"><sub><b>Table 1.1.</b> The five eras of spatial intelligence compared along six dimensions: how each treated space, its core representations, what the representation was for, its characteristic methods, the fields that drove it, and what it left unsolved for the next era.</sub></p>
+<p align="center"><sub><b>Table 1.1.</b> Spatial representations, tasks and methods across the five eras.</sub></p>
 
 | | **I. Symbolic and cognitive**<br>1950s–1980s | **II. Geometric and probabilistic**<br>1980s–2012 | **III. Learning-based**<br>2012–2019 | **IV. Foundation models**<br>2019–2023 | **V. World-centered**<br>2023– |
 |:--|:--|:--|:--|:--|:--|
@@ -2377,8 +2377,6 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 <a name="sec-7-5"></a>
 
 ### 7.5. Spatial Reasoning Benchmarks
-
-The **Number** column counts questions, scenes, videos or environments, depending on the benchmark.
 
 **Physical Focused Spatial Reasoning**
 
