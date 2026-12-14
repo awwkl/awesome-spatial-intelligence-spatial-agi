@@ -51,7 +51,7 @@ Example:
 
 Entries are grouped by year, newest first, under a bold year label such as `**2025**`. Place a new entry at the top of its year. Historical tables use the year of the milestone.
 
-The [chapter index](bib/README.md) and [BibTeX](bib/refs.bib) track the handbook. For a paper cited in the book, use its existing citation key and list it once in each chapter that cites it.
+For papers cited in the handbook, use the existing key in [refs.bib](bib/refs.bib).
 
 ---
 

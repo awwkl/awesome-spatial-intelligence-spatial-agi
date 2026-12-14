@@ -16,15 +16,13 @@
 
 A reading list for the [Spatial Intelligence handbook](https://spatial-agi.github.io/), organized by chapter and topic.
 
-**1,555 selected works** · [All 3,017 references by chapter](bib/README.md) · [BibTeX](bib/refs.bib)
-
 ---
 
 ### News
 
-> **2026-12-14** · Updated the chapter list, figures, spatial reasoning benchmarks and book citation. Added references by chapter.
+> **2026-12-14** · Updated the chapter list, figures, spatial reasoning benchmarks and book citation.
 >
-> **2026-11-12** · Released the first list of 1,419 papers.
+> **2026-11-12** · Released the initial reading list.
 
 ---
 
@@ -250,8 +248,6 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 | **Characteristic methods** | heuristic search, rule-based planning, logic | Bayesian filtering, nonlinear least squares, multi-view geometry | supervised and self-supervised deep networks | large-scale pretraining, contrastive alignment, instruction tuning | action-conditioned prediction, memory, closed-loop learning |
 | **Main fields** | cognitive science, classical AI, early robotics | robotics, photogrammetry and vision, GIS | computer vision, autonomous driving | multimodal AI, neural rendering, embodied AI | embodied AI, simulation and digital twins, AR/VR |
 | **Left unsolved** | meaning asserted by rules, not inferred from noisy sensing | features and pipelines engineered by hand | one model per task; no persistent world model | no persistent state that action updates | open: long-horizon consistency under motion and partial observability |
-
-Milestone dates follow Figure 1.3 and may precede the cited publication.
 
 **2026**
 
@@ -2382,7 +2378,7 @@ Milestone dates follow Figure 1.3 and may precede the cited publication.
 
 ### 7.5. Spatial Reasoning Benchmarks
 
-Counts follow Table 7.6 and may refer to questions, scenes, videos or environments. “Undeclared” indicates an unspecified perspective. Q-Spatial++ links to the dataset paper and SVQA-R1 to the evaluation cited in the handbook.
+The **Number** column counts questions, scenes, videos or environments, depending on the benchmark.
 
 **Physical Focused Spatial Reasoning**
 
@@ -4351,7 +4347,7 @@ Counts follow Table 7.6 and may refer to questions, scenes, videos or environmen
 
 # 🚀 Useful Links
 
-[Handbook](https://spatial-agi.github.io/) · [Literature explorer](https://spatial-agi.github.io/explore/literature/) · [References by chapter](bib/README.md) · [BibTeX](bib/refs.bib)
+[Handbook](https://spatial-agi.github.io/) · [Literature explorer](https://spatial-agi.github.io/explore/literature/) · [BibTeX](bib/refs.bib)
 
 ### Surveys and Further Reading
 
