@@ -12,7 +12,7 @@ We list work that is **cited in the Handbook of Spatial Intelligence** or that d
 
 - spatial representations in 2D, 3D, 4D, language, audio, and across modalities
 - spatial perception, spatial reasoning, and spatial reconstruction and generation
-- spatial intelligence in embodied systems, virtual realities, geo-spatial systems, biomedicine and natural science, and assistance
+- spatial intelligence in embodied systems, virtual realities, geo-spatial systems, biomedicine and natural science, intelligent assistance, and other applications in construction, sport, heritage, marine robotics and retail
 - benchmarks and datasets that evaluate any of the above
 
 Out-of-scope: work that uses spatial terms only as vocabulary, and general-purpose models without a spatial component.
@@ -33,23 +33,25 @@ One paper per pull request is preferred, unless the papers form an obvious clust
 ## Entry format
 
 ```markdown
-- [**Paper Title**](paper-url) [![Paper](https://img.shields.io/badge/VENUE-COLOR)](paper-url) [![Star](https://img.shields.io/github/stars/USER/REPO.svg?style=social&label=Star)](https://github.com/USER/REPO) <!-- MM-YY -->
+- [**Paper Title** ![Paper][venue-id]](paper-url) [![Star](https://img.shields.io/github/stars/USER/REPO.svg?style=social&label=Star)](https://github.com/USER/REPO) <!-- MM-YY -->
 ```
 
 Rules:
 
-- **Title** is wrapped in `[**...**]` and links to the paper itself: the arXiv abstract page when there is one, otherwise the publisher page.
-- **Venue badge** uses the palette below. A preprint without a venue uses `arXiv-b22222`.
+- **Title and venue** share a link to the paper. Check the title, authors and edition against the arXiv record, proceedings or publisher page.
+- **Venue badge** uses the palette below. Reuse a `[venue-...]` image reference at the end of the README. A preprint without a venue uses `[venue-arxiv]`.
 - **Code badge** is included only for the repository released by the authors. Third-party reimplementations are not listed.
-- **Trailing comment** `<!-- MM-YY -->` records the month and year of first public release and is used for sorting.
+- **Trailing comment** uses `<!-- MM-YY -->` for the first arXiv posting or `<!-- YY -->` for a bibliographic year.
 
 Example:
 
 ```markdown
-- [**Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data**](https://arxiv.org/abs/2401.10891) [![Paper](https://img.shields.io/badge/CVPR-8A2BE2)](https://arxiv.org/abs/2401.10891) [![Star](https://img.shields.io/github/stars/LiheYoung/Depth-Anything.svg?style=social&label=Star)](https://github.com/LiheYoung/Depth-Anything) <!-- 01-24 -->
+- [**Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data** ![Paper][venue-cvpr]](https://arxiv.org/abs/2401.10891) [![Star](https://img.shields.io/github/stars/LiheYoung/Depth-Anything.svg?style=social&label=Star)](https://github.com/LiheYoung/Depth-Anything) <!-- 01-24 -->
 ```
 
-Entries are grouped by year, newest first, under a bold year label such as `**2025**`. Place a new entry at the top of its year.
+Entries are grouped by year, newest first, under a bold year label such as `**2025**`. Place a new entry at the top of its year. Historical tables use the year of the milestone.
+
+The [chapter index](bib/README.md) and [BibTeX](bib/refs.bib) track the handbook. For a paper cited in the book, use its existing citation key and list it once in each chapter that cites it.
 
 ---
 
@@ -59,7 +61,7 @@ Entries are grouped by year, newest first, under a bold year label such as `**20
 |---|---|
 | Introduces a benchmark for spatial reasoning | The matching table under **7.5. Spatial Reasoning Benchmarks** |
 | Studies how space was represented in an earlier era | The matching era table under **1.2. Historical Evolution and Milestones** |
-| Proposes a representation or an alignment method | The matching section of **Part II · Spatial-aware Representation** |
+| Proposes a representation or an alignment method | The matching section of **Part II · Spatially Aware Representation** |
 | Addresses detection, depth, pose, structure, motion, or grounding | The matching section of **6. Spatial Perception** |
 | Reasons over space with symbolic, learned, or foundation-model methods | The matching section of **7. Spatial Reasoning** |
 | Generates images, 3D content, video, motion, 4D content, or worlds | The matching section of **8. Spatial Reconstruction and Generation** |
@@ -120,7 +122,7 @@ Use these badge colors so that the page stays visually consistent. To add a venu
 - [ ] The paper is in scope and not already listed.
 - [ ] The entry follows the format above and the badges render correctly.
 - [ ] Every link resolves, and the paper link is the paper itself rather than a search page.
-- [ ] The year placement and the `<!-- MM-YY -->` comment match the first public release.
+- [ ] The year and trailing comment follow the convention above.
 - [ ] The code badge links to the authors' own repository.
 - [ ] No unrelated parts of the README were changed.
 

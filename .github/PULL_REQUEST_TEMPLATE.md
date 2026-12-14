@@ -24,11 +24,12 @@ Please read CONTRIBUTING.md before submitting. One paper per pull request is pre
 
 - [ ] Spatial Reasoning Benchmarks
 - [ ] Foundations → which era: ___
-- [ ] Spatial-aware Representation → which: ___
+- [ ] Spatially Aware Representation → which: ___
 - [ ] Spatial Perception → which: ___
 - [ ] Spatial Reasoning → which: ___
 - [ ] Spatial Reconstruction and Generation → which: ___
 - [ ] Applications → which: ___
+- [ ] Discussions and Futures → which: ___
 
 ## Why it is in scope
 
@@ -41,7 +42,7 @@ Please read CONTRIBUTING.md before submitting. One paper per pull request is pre
 
 ## Checklist
 
-- [ ] Entry follows the format in CONTRIBUTING.md (bold title, venue badge, optional star badge, `<!-- MM-YY -->` comment).
+- [ ] Entry follows the format in CONTRIBUTING.md (bold title, venue badge, optional star badge, date comment).
 - [ ] All links resolve; no empty `()` link targets.
 - [ ] Paper is not already listed (I searched the README).
 - [ ] I did not modify unrelated sections.
