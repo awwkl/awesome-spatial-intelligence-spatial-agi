@@ -1,7 +1,7 @@
 <h2 align="center">Spatial Intelligence: Foundations, Architectures,<br>Methodologies, Applications and Challenges</h2>
 <div align="center">
 
-![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?style=plastic&logo=arxiv)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.31362-b31b1b?style=plastic&logo=arxiv)](https://arxiv.org/abs/2612.31362)
 [![Web Page](https://img.shields.io/badge/Web%20Page-Handbook-1f6feb?style=plastic&logo=googlechrome&logoColor=white)](https://spatial-agi.github.io/)
 [![Maintenance](https://img.shields.io/badge/Maintenance-FF9800?style=plastic&logo=maintenance&logoColor=white)](https://github.com/spatial-agi/awesome-spatial-intelligence/issues)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=plastic&logo=github)](CONTRIBUTING.md)
@@ -4445,7 +4445,9 @@ If you use the handbook or this list in your work, please cite the book.
                Chang, Kai-Wei and Cai, Jianfei and Lee, Yong Jae and
                Luo, Jiebo and Sebe, Nicu and Yang, Ming-Hsuan and Fei, Hao},
   year      = {2026},
-  url       = {https://spatial-agi.github.io}
+  eprint    = {2612.31362},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2612.31362}
 }
 ```
 
